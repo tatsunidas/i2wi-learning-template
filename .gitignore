@@ -1,0 +1,14 @@
+# 個人情報や、共有すべきでないもの
+*.env
+.env.*
+secrets/
+*.key
+
+# OS が作るもの
+.DS_Store
+Thumbs.db
+
+# 生成物
+node_modules/
+__pycache__/
+*.pyc
