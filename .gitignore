@@ -12,3 +12,8 @@ Thumbs.db
 node_modules/
 __pycache__/
 *.pyc
+
+# 統合課題の応用編（通知の鍵・購読・仮想環境・会話の記録）
+unit11/.venv/
+unit11/src/push/
+unit11/src/log/
